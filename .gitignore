@@ -1,0 +1,15 @@
+dist/
+site.tar.gz
+
+node_modules/
+.env*
+*.sqlite*
+.cache/
+
+.cache/
+*.pem
+*.key
+*.p12
+.DS_Store
+*.bundle
+*.zip

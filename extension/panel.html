@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Swayline capture</title
+  ><style>
+    body {
+      font: 16px/1.5 system-ui;
+      color: #17243c;
+      padding: 12px;
+    }
+    button {
+      border: 0;
+      background: #204eea;
+      color: white;
+      border-radius: 20px;
+      padding: 10px 18px;
+      font: inherit;
+    }
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ced7e7;
+      box-sizing: border-box;
+      font: inherit;
+      border-radius: 8px;
+      margin: 12px 0;
+    }
+  </style>
+  <h2>Swayline</h2>
+  <p>
+    Select text on a page and click the extension icon. Review the excerpt
+    before opening your workspace. Do not capture sensitive data.
+  </p>
+  <button id="read">Read selection</button>
+  <p role="status"></p>
+  <label>Title<input id="title" maxlength="180" /></label
+  ><label
+    >Notes<textarea id="excerpt" rows="10" maxlength="1400"></textarea></label
+  ><button id="open">Review in workspace</button>
+  <script src="panel.js"></script>
+</html>

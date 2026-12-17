@@ -1,0 +1,1 @@
+CREATE TABLE workspaces (owner TEXT PRIMARY KEY, version INTEGER NOT NULL, body TEXT NOT NULL);

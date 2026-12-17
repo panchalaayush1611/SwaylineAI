@@ -1,0 +1,9 @@
+{
+ "manifest_version":3,
+ "name":"Swayline Capture",
+ "version":"0.1.0",
+ "permissions":["activeTab","sidePanel","scripting"],
+ "action":{"default_title":"Capture for Swayline"},
+ "side_panel":{"default_path":"panel.html"},
+ "background":{"service_worker":"background.js"}
+}
